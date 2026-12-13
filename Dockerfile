@@ -1,6 +1,6 @@
 # The weather slowapp: the renderer (numpy, SciPy, Shapely, contourpy, tifffile) on the scientific
 # base, pinned by tag and digest; Dependabot opens a PR when slowapp-base releases.
-FROM ghcr.io/mike-anderson/slowapp-python-sci:1.5.0@sha256:fe0eadd3570670c298dff90f7301c5851612f7188c5b7cae450ec5137c84eec9
+FROM ghcr.io/mike-anderson/slowapp-python-sci:1.6.0@sha256:588117ddcd7720e150ba1f69ff1a6b23653681c43d7d78245192bd14180be67b
 # Public holidays: the `holidays` wheel and its two dependencies, pinned with their sha256 in
 # wheels.lock and unpacked into /opt/app/site (no pip in the base). First, so app changes reuse the layer.
 COPY wheels.lock tools/install_wheels.py /tmp/wheels/
